@@ -69,7 +69,7 @@ Overengineering finally paid off.
 |---|---|
 | Language | Python 3.14.10 |
 | Operating system | Arch Linux |
-| IDE | GNU Nano |
+| IDE | Nano |
 | Planning time | ~30 minutes |
 | Total development time | ~1 hour and 20 minutes |
 
