@@ -27,12 +27,13 @@ to make questionable decisions?
 | 04 | Perilous Pier | ⭐ | ⭐ |
 | 05 | Rhythmic Factory | ⭐ | ⭐ |
 | 06 | Obscured Airfield | ⭐ | ⭐ |
+| 07 | Lava Flows | ⭐ | ⭐ |
 
 ## Daily Development Reports
 
 <!-- DAY 01 START -->
 
-## Day 01 — Dusty Shed ⭐⭐
+## Day 01 — Dusty Shed
 
 > The shed was dusty. The code wasn't.
 
@@ -73,43 +74,14 @@ python dusty_shed.py --all-ranking
 python dusty_shed.py --export-json
 ```
 
-### Results
-
-| Part | Answer | Status |
-|---|---:|---|
-| Part 1 | — | Accepted |
-| Part 2 | — | Accepted |
-
-### Complexity
-
-| Part | Time | Space |
-|---|---|---|
-| Part 1 | — | — |
-| Part 2 | — | — |
-
-### Benchmarks
-
-| Implementation | Execution time |
-|---|---:|
-| Original | — |
-| Optimized | — |
-
-### Validation
-
-—
-
 ### Development Log
 
 | Metric | Details |
 |---|---|
-| Date | — |
-| Start | — |
-| End | — |
 | Development time | 1h 20m |
 | Editor | GNU Nano |
 | Dependencies | Python standard library |
 | Development methodology | Frequency counting, sorting and ranking. |
-| Overengineering level | — |
 | Lines of code | 18 → 34 lines |
 
 ### Theme Song
@@ -149,7 +121,7 @@ More thinking than coding, with an unnecessary database consultation.
 
 <!-- DAY 02 START -->
 
-## Day 02 — Robot Path ⭐⭐
+## Day 02 — Robot Path
 
 > Around the world. Literally.
 
@@ -195,43 +167,16 @@ python robot_path.py --max-seq --show-seq
 python robot_path.py --max-seq --json
 ```
 
-### Results
-
-| Part | Answer | Status |
-|---|---:|---|
-| Part 1 | — | Accepted |
-| Part 2 | — | Accepted |
-
-### Complexity
-
-| Part | Time | Space |
-|---|---|---|
-| Part 1 | — | — |
-| Part 2 | — | — |
-
-### Benchmarks
-
-| Implementation | Execution time |
-|---|---:|
-| Original | — |
-| Optimized | — |
-
-### Validation
-
-—
-
 ### Development Log
 
 | Metric | Details |
 |---|---|
-| Date | — |
 | Start | 07:20 |
 | End | 08:10 |
 | Development time | 50m |
 | Editor | GNU Nano |
 | Dependencies | Python standard library |
 | Development methodology | Modular arithmetic, cyclic navigation and greedy algorithms. |
-| Overengineering level | — |
 | Lines of code | 123 lines |
 
 ### Theme Song
@@ -285,7 +230,7 @@ The mathematical solution was simple. I compensated by developing additional sof
 
 <!-- DAY 03 START -->
 
-## Day 03 — Foggy Forest ⭐⭐
+## Day 03 — Foggy Forest
 
 > Couldn't see the forest for the squares.
 
@@ -330,27 +275,6 @@ python foggy_forest.py --all --ranking --min=10
 python foggy_forest.py --all --json
 ```
 
-### Results
-
-| Part | Answer | Status |
-|---|---:|---|
-| Part 1 | 331 | Accepted |
-| Part 2 | 1,369 | Accepted |
-
-### Complexity
-
-| Part | Time | Space |
-|---|---|---|
-| Part 1 | — | — |
-| Part 2 | — | — |
-
-### Benchmarks
-
-| Implementation | Execution time |
-|---|---:|
-| Original | — |
-| Optimized | — |
-
 ### Validation
 
 | Category | Squares |
@@ -371,15 +295,10 @@ The elves don't care about my algorithm's elegance, and neither do the stars.
 
 | Metric | Details |
 |---|---|
-| Date | — |
-| Start | — |
-| End | — |
 | Development time | Approximately 47m |
 | Editor | GNU Nano |
 | Dependencies | Python standard library |
 | Development methodology | Directional accumulators, hash sets and vector rotation. |
-| Overengineering level | — |
-| Lines of code | — |
 
 ### Theme Song
 
@@ -478,7 +397,7 @@ Overengineering wins again. The elves requested a square counter and received a 
 
 <!-- DAY 04 START -->
 
-## Day 04 — Perilous Pier ⭐⭐
+## Day 04 — Perilous Pier
 
 > Rage against the printing machine.
 
@@ -526,12 +445,7 @@ Place `input.txt` in the same directory as the script.
 python barcode_printer.py
 ```
 
-### Results
-
-| Part | Processed data | Answer | Status |
-|---|---|---:|---|
-| Part 1 | 3,957 barcodes | 7934 | Accepted |
-| Part 2 | 20,000 characters | 1684 | Accepted |
+Part 1 processed 3,957 barcodes. Part 2 processed 20,000 characters.
 
 ### Benchmarks
 
@@ -593,10 +507,6 @@ All tested implementations produced consistent results.
 
 ### Developer's Notes
 
-Music played during development:
-
-- Up to 21°C — Blue Archive OST
-
 The original task was to print barcodes.
 
 Somewhere along the way, it became an investigation into
@@ -641,7 +551,7 @@ its responsibility in the first place.
 
 <!-- DAY 05 START -->
 
-## Day 05 — Rhythmic Factory ⭐⭐
+## Day 05 — Rhythmic Factory
 
 > Harder, better, faster, warmer. It's a microwave, after all.
 
@@ -708,13 +618,6 @@ No JSON export.
 
 Just two print statements.
 
-### Results
-
-| Part | Answer | Status |
-|---|---:|---|
-| Part 1 | 18827 | Accepted |
-| Part 2 | 40752998 | Accepted |
-
 ### Complexity
 
 Let B represent the number of buttons and V represent
@@ -779,18 +682,6 @@ JSON export was considered.
 Unfortunately, so was the amount of effort required.
 
 ### Developer's Notes
-
-Music played during development:
-
-- Kaibutsu — YOASOBI
-- MTC — S3RL
-- Bloody Stream — Coda
-
-The second track raised several questions.
-
-The third was selected for relaxation purposes.
-
-Somehow.
 
 Unfortunately, the developer failed to find a legitimate
 excuse to procrastinate productively.
@@ -872,7 +763,7 @@ Understood by nobody.*
 
 <!-- DAY 06 START -->
 
-## Day 06 — Obscured Airfield ⭐⭐
+## Day 06 — Obscured Airfield
 
 > The Elves call it pixie dust. Sure, gentlemen.
 
@@ -948,15 +839,6 @@ python airfield_lighting.py
 The program prints the central light ID followed by
 the requested coordinates.
 
-### Results
-
-| Part | Status |
-|---|---|
-| Part 1 | Accepted |
-| Part 2 | Accepted |
-
-Total Advent of Code progress after completion: 12 stars.
-
 ### Complexity
 
 Let V represent the number of lights, E the number of
@@ -1027,24 +909,6 @@ Unfortunately, the developer was sleepy.
 
 ### Developer's Notes
 
-Music played during development:
-
-- HIGH5LANDER — Nor
-- Raise the Huddle — Nor
-- FEEEEVER TIME — Nor
-- RE Aoharu — Nor
-- KARAKURhythm — Nor
-- HIGH5LANDER (Esosupa Remix)
-
-**Post-Development Mandatory Break**
-
-- GGF — Nor
-
-Development and documentation were temporarily
-interrupted due to an exceptionally good soundtrack.
-
-No corrective action required.
-
 The Elves' tangled lighting system reminded the developer
 of his own headset cables.
 
@@ -1058,9 +922,6 @@ Instead, he implemented a coordinate reconstruction
 system with eight geometric transformations.
 
 SIX SEVEN.
-
-Development was powered primarily by Blue Archive's
-soundtrack.
 
 The developer's remaining cognitive resources were
 insufficient for internationalization.
@@ -1111,3 +972,59 @@ The developer disagrees.
 </details>
 
 <!-- DAY 06 END -->
+
+<!-- DAY 07 START -->
+
+## Day 07 — Lava Flows
+
+> 801 instructions to find a shovel. Just bring your own next time
+
+<details>
+<summary>Development Report</summary>
+
+### Overview
+
+Locate an emergency backup shovel and a barrel of quantum uncertainty buried near a volcano.
+
+### Solution
+
+- **Part 1:** Recursive dependency resolution and memoization.
+- **Part 2:** Basic algebra using biological hardware.
+
+### Usage
+
+`python find_shovel.py`
+
+### Development Log
+
+| Field            | Value            |
+| ---------------- | ---------------- |
+| Date             | December 7, 2026 |
+| Start            | 06:31 AM         |
+| Development Time | ~20 minutes      |
+| Language         | Python 3.14.10   |
+| Editor           | GNU Nano         |
+
+### Theme Song
+
+**Diggy Diggy Hole — Wind Rose**
+
+### Developer's Notes
+
+The Elves implemented security through incompetence.
+
+My conspiracy theory is that they simply lost everything and invented security measures to justify the existence of the IT department.
+
+Microsoft would be proud.
+
+We can't let computers solve everything. Let the brain do some basic math too.
+
+This is clearly not an excuse to avoid coding Part 2.
+
+According to the law of equivalent exchange, simpler challenges require fewer unnecessary comments.
+
+The barrel was found. My uncertainties remain.
+
+</details>
+
+<!-- DAY 07 END -->
